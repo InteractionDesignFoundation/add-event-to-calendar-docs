@@ -48,3 +48,4 @@ _List your package/repo here_
 ## Materials & Links
  1. [Online calendar link generator](https://stripo.email/calendar-link-generator/)
  1. [How to Create an “Add to Calendar” Link for Your Emails](https://litmus.com/blog/how-to-create-an-add-to-calendar-link-for-your-emails)
+ 1. [Free add to calendar link generator (Google, Outlook, Apple, Yahoo and .ics)](https://emailtimer.app/tools/add-to-calendar-link-generator/)
